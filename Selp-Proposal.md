@@ -1,8 +1,8 @@
-Welcome to the yelp-clone wiki!
+Welcome to the Selp wiki!
 
-# Yelp-clone Proposal
+# Selp Proposal
 
-[Yelp-clone]() (this link doesn't work yet :P)
+[Selp]() (this link doesn't work yet :P)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
