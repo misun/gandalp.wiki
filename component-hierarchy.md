@@ -1,30 +1,30 @@
-General
+## General
 
 ***
 * App
-* * NavBar
-* * MainPage (all other Components are rendered inside here)
-* * Footer
+  * NavBar
+  * MainPage (all other Components are rendered inside here)
+  * Footer
 
-Session Form 
+## Session Form 
 
 ***
 * SessionFormContainer
-* * SessionForm
+  * SessionForm
 
-* * Sign Up
+  * Sign Up
 
-Home
+##  Home
 ***
 * SearchContainer
-* * PlaceContainer
-* * LocationContainer
+  * PlaceContainer
+  * LocationContainer
 * TreasureContainer
-* * RestaurantsIndexContainer 
-* * NightLifeIndexContainer
-* * HomeServices Container
-* * Delivery Container
+  * RestaurantsIndexContainer 
+  * NightLifeIndexContainer
+  * HomeServices Container
+  * Delivery Container
 
-User Search
+## User Search
 
 ***
