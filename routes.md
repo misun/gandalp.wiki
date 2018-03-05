@@ -9,9 +9,6 @@
     GET "/api/businesses" - returns relevant business
     GET "/api/businesses/:id" - shows business
 
-### Photos:
-    GET "/api/businesses/:id/photos" - returns all photos for a given business
-
 ### Review:
     DELETE "/api/reviews/:id" -deletes a review
     POST "/api/businesses/:id/reviews" - creates a review
