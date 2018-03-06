@@ -2,8 +2,8 @@
 |column name###|data type###|details###|
 |---|---|---|
 |id|integer|null false, primary key|
-|first_name|string|null false|
-|last_name|string|null false|
+|f_name|string|null false|
+|l_name|string|null false|
 |username|string|null false|
 |password_digest|string|null false|
 |session_token|string|null false|
