@@ -9,70 +9,58 @@
             stars: 4.5,
             price_range: 2, // price would represent like $$
             category: [Thai, Asian Fusion],
-            
-            pictures: [xxxx1.jpg, xxx2.jpg], 
-            
-            operation_hours: {
-                mon: 11:30 - 11:00, 
-                tue: 11:30 - 11:00, 
-                wed: 11:30 - 11:00, 
-                thu: 11:30 - 11:00, 
-                fri: 11:30 - 11:00, 
-                sat: 11:30 - 11:00, 
-                sun: 11:30 - 11:00, 
-            }, 
-            menu: {
-              "porkbelly": 9, 
-              "curry chicken pad thai": 9                
-            }
-            more_info: {
-              "takes reservation": no, 
-              "delivery": no, 
-              "take-out": yes, 
-              "accepts credit cards": yes, 
-              "accepts applye pay": no
-            },
-            location: { 
-                addr: 80 Wayne St, Jersey City, NJ 07302, 
-                direction: link_url, 
-                phone: 201-737-4911, 
-                share: send_url
-            } //this should be data from google API 
+
+            photo_id: 1,
+            img_url: '/assets/img1.jpg',
+
+            mon: "11:30 - 11:00",
+            tue: "11:30 - 11:00",
+            wed: "11:30 - 11:00",
+            thu: "11:30 - 11:00",
+            fri: "11:30 - 11:00",
+            sat: "11:30 - 11:00",
+            sun: "11:30 - 11:00",
+
+            //this should be data from google API
+            addr: 80 Wayne St, Jersey City, NJ 07302,
+            direction: link_url,
+            phone: 201-737-4911,
+            share: send_url
          }
         },
-        
+
         users: {
           11: {
             id: 11,
             username: "blue_macaw",
-            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg", 
-            reviews: 32, 
-            location: 
+            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+            reviews: 32,
+            location: 07643
           }
           23: {
             id: 11,
             username: "blue_macaw",
-            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg", 
-            reviews: 32, 
-            location: 
+            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+            reviews: 32,
+            location: 07643
           },
           25: {
             id: 11,
             username: "blue_macaw",
-            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg", 
-            reviews: 32, 
-            location: 
+            img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+            reviews: 32,
+            location: 07643
           }
         }
       },
       reviews: {
-        1: { id: 1, 
-             img_url: profile1.jpg, 
+        1: { id: 1,
+             img_url: profile1.jpg,
              comment: "the protein choices range from prok belly to crab cake with sriracha mayo"
             },
         2: { id: 2,
              img_url: profile2.jpg
-           }, 
+           },
         3: { id: 3,
              img_url: profile3.jpg
             }
