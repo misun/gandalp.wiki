@@ -4,7 +4,7 @@
 |id|integer|null false, primary key|
 |first_name|string|null false|
 |last_name|string|null false|
-|email|string|null false|
+|username|string|null false|
 |password_digest|string|null false|
 |session_token|string|null false|
 |zip_code|string|optional|
