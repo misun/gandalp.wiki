@@ -55,14 +55,14 @@
       },
       reviews: {
         1: { id: 1,
-             img_url: profile1.jpg,
              comment: "the protein choices range from prok belly to crab cake with sriracha mayo"
             },
         2: { id: 2,
-             img_url: profile2.jpg
+              comment: "taco is awesome"
+
            },
         3: { id: 3,
-             img_url: profile3.jpg
+              commnet: "salas is fresh!!"
             }
       },
       ui: {
