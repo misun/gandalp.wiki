@@ -7,7 +7,7 @@
 |email|string|null false|
 |password_digest|string|null false|
 |session_token|string|null false|
-|zip_code|string|null false|
+|zip_code|string|optional|
 |birthday|date|optional|
 |profile_pic|string|optional|
 |created_at|datetime|not null|
@@ -18,6 +18,7 @@
 |column name###|data type###|details###|
 |---|---|---|
 |id|integer|null false, primary key|
+|owner_id|integer|null false, foreign key|
 |name|string|null false|
 |address|string|null false|
 |phone_number|string|null false|
@@ -25,10 +26,12 @@
 |website|string|optional|
 |cuisine|string|null false|
 |monday|string|optional|
-|monday|string|optional|
-|monday|string|optional|
-|monday|string|optional|
-|monday|string|optional|
+|tuesday|string|optional|
+|wednesday|string|optional|
+|thursday|string|optional|
+|friday|string|optional|
+|saturday|string|optional|
+|sunday|string|optional|
 |created_at|datetime|null false|
 |updated_at|datetime|null false|
 |Reviews|
@@ -40,10 +43,7 @@
 |user_id|integer|null false, foreign key|
 |business_id|integer|null false, foreign key|
 |rating|integer|null false|
-|price_range|integer|optional|
 |body|text|null false|
-|delivery|boolean|optional|
-|noise_level|integer|optional|
 |timestamp|date|null false|
 |created_at|datetime|null false|
 |updated_at|datetime|null false|
@@ -53,5 +53,6 @@
 |column name###|data type###|details###|
 |---|---|---|
 |id|integer|null false, primary key|
-|user_id|integer|null false, primary key|
-|business_id|integer|null false, primary key|
+|img_url|string| null false|
+|user_id|integer|null false, foreign key|
+|business_id|integer|null false, foreign key|
