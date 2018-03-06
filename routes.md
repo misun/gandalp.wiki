@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### Session:
-    GET "/api/session" - Log in
+    GET "/api/psession" - Log in
     DELETE "/api/session" - Log out
 ### Business:
     GET "/api/businesses" - returns relevant business
@@ -25,9 +25,7 @@
 	"/login" => form
 	"/search" => during search
 	"/biz/business_id" => business page
-	"/map/business_id" => map view for directions
 	"/biz_user_photos" => add photo for a business
-	"/users/:userId" => user profile
-	"/reviews/:reviewId/edit" => to edit a review"
-	"/reviews/new" => make a new review
+	"/biz/reviews/:reviewId/edit" => to edit a review"
+	"/biz/reviews/new" => make a new review
 	"/biz/photos/new" => add a new photo
