@@ -13,6 +13,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 |Businesses|
+|Photos|
 
 ## Businesses
 |column name###|data type###|details###|
