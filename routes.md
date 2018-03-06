@@ -3,21 +3,26 @@
 
 ## API Endpoints
 ### Session:
-    GET "/api/psession" - Log in
+    POST "/api/psession" - Log in
     DELETE "/api/session" - Log out
 ### Business:
     GET "/api/businesses" - returns relevant business
     GET "/api/businesses/:id" - shows business
+    POST "/api/businesses/" - create business
+    PATCH "/api/businesses/:id" - update business
+    DELETE "/api/businesses/:id" - delete business
 
 ### Review:
     DELETE "/api/reviews/:id" -deletes a review
     POST "/api/businesses/:id/reviews" - creates a review
-    PATCH "/api/businesses/:id/reviews" -edits a review
+    PATCH "/api/businesses/:id/reviews" -update a review
 
 ### Users:
-    GET "/api/users/:id" -shows user page 
+    GET "/api/users/:id" -shows user page (not sure)
     POST "/api/users" -sign up
     PATCH "/api/users/:id" -update user 
+    DELETE "/api/users/:id" -delete user 
+
 
 ## Frontend:
 	"/" => landing
