@@ -24,20 +24,11 @@
 |profile_pic|string|null false|
 |website|string|optional|
 |cuisine|string|null false|
-|mon_start_time|integer|optional|
-|mon_end_time|integer|optional|
-|tue_start_time|integer|optional|
-|tue_end_time|integer|optional|
-|wed_start_time|integer|optional|
-|wed_end_time|integer|optional|
-|thur_start_time|integer|optional|
-|thur_end_time|integer|optional|
-|fri_start_time|integer|optional|
-|fri_end_time|integer|optional|
-|sat_start_time|integer|optional|
-|sat_end_time|integer|optional|
-|sun_start_time|integer|optional|
-|sun_end_time|integer|optional|
+|monday|string|optional|
+|monday|string|optional|
+|monday|string|optional|
+|monday|string|optional|
+|monday|string|optional|
 |created_at|datetime|null false|
 |updated_at|datetime|null false|
 |Reviews|
