@@ -7,11 +7,10 @@
 |username|string|null false|
 |password_digest|string|null false|
 |session_token|string|null false|
-|zip_code|string|optional|
-|birthday|date|optional|
-|profile_pic|string|optional|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+|zip_code|string|optional|
+|birthday|date|optional|
 |Businesses|
 |Photos|
 
@@ -23,7 +22,6 @@
 |name|string|null false|
 |address|string|null false|
 |phone_number|string|null false|
-|profile_pic|string|null false|
 |website|string|optional|
 |cuisine|string|null false|
 |monday|string|optional|
@@ -36,6 +34,7 @@
 |created_at|datetime|null false|
 |updated_at|datetime|null false|
 |Reviews|
+|Photos|
 
 ## Reviews
 |column name###|data type###|details###|
