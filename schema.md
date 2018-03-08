@@ -23,7 +23,6 @@
 |price_range|string|optional|
 |category|string|optional|
 |address|string|optional|
-|direction|string|optional
 |phone|string|optional|
 |monday|string|optional|
 |tuesday|string|optional|
