@@ -22,7 +22,6 @@
 |name|string|null false|
 |price_range|string|null false|
 |category|string|null false|
-|address|string|null false|
 |phone|string|null false|
 |address|string|optional|
 |direction|string|null false|
