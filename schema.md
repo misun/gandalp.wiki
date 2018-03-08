@@ -20,8 +20,8 @@
 |id|integer|null false, primary key|
 |owner_id|integer|optional, foreign key|
 |name|string|null false|
-|price_range|string|null false|
-|category|string|null false|
+|price_range|string|optional|
+|category|string|optional|
 |address|string|optional|
 |direction|string|optional
 |phone|string|optional|
