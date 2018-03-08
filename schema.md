@@ -22,10 +22,9 @@
 |name|string|null false|
 |price_range|string|null false|
 |category|string|null false|
-|menu|string|null false|
 |address|string|optional|
-|direction|string|null false|
-|phone|string|null false|
+|direction|string|optional
+|phone|string|optional|
 |monday|string|optional|
 |tuesday|string|optional|
 |wednesday|string|optional|
