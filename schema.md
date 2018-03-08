@@ -18,7 +18,7 @@
 |column name###|data type###|details###|
 |---|---|---|
 |id|integer|null false, primary key|
-|owner_id|integer|null false, foreign key|
+|owner_id|integer|optional, foreign key|
 |name|string|null false|
 |price_range|string|null false|
 |category|string|null false|
