@@ -22,7 +22,7 @@
 |name|string|null false|
 |price_range|string|null false|
 |category|string|null false|
-|phone|string|null false|
+|menu|string|null false|
 |address|string|optional|
 |direction|string|null false|
 |phone|string|null false|
