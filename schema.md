@@ -20,10 +20,13 @@
 |id|integer|null false, primary key|
 |owner_id|integer|null false, foreign key|
 |name|string|null false|
+|price_range|string|null false|
+|category|string|null false|
 |address|string|null false|
-|phone_number|string|null false|
-|website|string|optional|
-|cuisine|string|null false|
+|phone|string|null false|
+|address|string|optional|
+|direction|string|null false|
+|phone|string|null false|
 |monday|string|optional|
 |tuesday|string|optional|
 |wednesday|string|optional|
