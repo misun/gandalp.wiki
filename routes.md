@@ -29,8 +29,8 @@
 	"/signup" => form
 	"/login" => form
 	"/search" => during search
-	"/biz/business_id" => business page
-	"/biz_user_photos" => add photo for a business
-	"/biz/reviews/:reviewId/edit" => to edit a review"
-	"/biz/reviews/new" => make a new review
-	"/biz/photos/new" => add a new photo
+	"/biz/" => business index page
+	"/biz/:businessId" => business page
+	"/biz/:businessId/reviews/:reviewId/edit" => to edit a review"
+	"/biz/:businessId/reviews/new" => make a new review
+	"/biz/:businessId/photos/new" => add a new photo
