@@ -22,7 +22,11 @@
     POST "/api/users" -sign up
     PATCH "/api/users/:id" -update user 
     DELETE "/api/users/:id" -delete user 
-
+### Photos:
+    GET "/api/photos/:id" -shows photo
+    POST "/api/photos" -create photo
+    PATCH "/api/photos/:id" -update photo 
+    DELETE "/api/photos/:id" -delete photo 
 
 ## Frontend:
 	"/" => landing
