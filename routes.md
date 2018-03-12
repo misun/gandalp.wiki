@@ -33,8 +33,8 @@
 	"/signup" => form
 	"/login" => form
 	"/search" => during search
-	"/biz/" => business index page
-	"/biz/:businessId" => business page
-	"/biz/:businessId/reviews/:reviewId/edit" => to edit a review"
-	"/biz/:businessId/reviews/new" => make a new review
-	"/biz/:businessId/photos/new" => add a new photo
+	"/business/" => business index page
+	"/business/:businessId" => business page
+	"/business/:businessId/reviews/:reviewId/edit" => to edit a review"
+	"/business/:businessId/reviews/new" => make a new review
+	"/business/:businessId/photos/new" => add a new photo
