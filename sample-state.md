@@ -8,10 +8,10 @@
             reviews_count: 240,
             stars: 4.5,
             price_range: 2, // price would represent like $$
-            category: [Thai, Asian Fusion],
+            category: "Thai, Asian Fusion",
 
-            photo_id: 1,
-            img_url: '/assets/img1.jpg',
+            
+            photos: [1, 3, 4, 5],
 
             mon: "11:30 - 11:00",
             tue: "11:30 - 11:00",
